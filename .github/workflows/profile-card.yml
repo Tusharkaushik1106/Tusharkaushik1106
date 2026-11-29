@@ -1,0 +1,51 @@
+name: Profile card
+
+# Re-renders dark_mode.svg and light_mode.svg, the card shown in README.md.
+#
+# - Edit profile.json (or ascii.txt) and push: the card is redrawn with the new text.
+# - To refresh the GitHub numbers every day, add a repository secret named
+#   ACCESS_TOKEN holding a token that can read your repositories. Until then
+#   the daily run changes nothing: it redraws the card from cache/stats.json.
+
+on:
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - profile.json
+      - ascii.txt
+      - update_profile.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-card
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render the card
+        env:
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+        run: python3 update_profile.py
+
+      - name: Commit if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dark_mode.svg light_mode.svg cache
+          if git diff --cached --quiet; then
+            echo "Card is already up to date."
+          else
+            git commit -m "Update profile card"
+            git pull --rebase
+            git push
+          fi

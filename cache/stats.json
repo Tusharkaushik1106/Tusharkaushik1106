@@ -1,0 +1,346 @@
+{
+ "counted_as": {
+  "authors": [
+   "U_kgDOCJa2JQ",
+   "U_kgDOC0EkkA"
+  ],
+  "ignore_commits_over": 0,
+  "skip_merge_commits": false
+ },
+ "repos": {
+  "03835defb35f03839535bc1f713a862be79b990eaa55913a8e778357dc26dc8b": {
+   "additions": 302507,
+   "commits": 95,
+   "deletions": 210354,
+   "oid": "3fe61ce4458c61659be8d4577bc9b1d6a90e2b5d"
+  },
+  "11fd2f8ea9c775371e4c2b0d7c8efdf48c3c4bf708cd8f74dac1f32c2ac4212d": {
+   "additions": 14164,
+   "commits": 24,
+   "deletions": 1196,
+   "oid": "5e49ddeac14c2717890a8cc7a7cffcd84c1df777"
+  },
+  "16c1217cf2cbd37590d6124e55ee577e2f1da52c6041b00e6265710d83adf2af": {
+   "additions": 213,
+   "commits": 3,
+   "deletions": 0,
+   "oid": "52ffbed3bf1bc229ddc69162600c52b251395f8d"
+  },
+  "16c5778dd7b102d89932205eeece7409c12cb0ca145600e354f0edf92f57496e": {
+   "additions": 1,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "a26f8fb1e2f916cf98e21ea2276c4a717ab76743"
+  },
+  "1e2d8bb9424ee8be0bfacb5e431d96b290ad22218ffcfad8b80634c2255ccef6": {
+   "additions": 192,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "0225470dc84e96f7078d8cd6dc86f0dfd626f491"
+  },
+  "1ee60ba126913d71e4b566a0f3c982816ac2760c95ae6b7fe4b12445d5f8640e": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "oid": "5419fd0a67706440380fce3647952cc6ada86033"
+  },
+  "294dc34c0b691bf22ce81211b00ccbd79a506ff0e27a6767b1c856f30c00a21c": {
+   "additions": 19754,
+   "commits": 18,
+   "deletions": 3408,
+   "oid": "1d69d21679e903d0b31ab0b13f9e484b52c9cb66"
+  },
+  "2e6f5ce64f34b8c4c224cae98060d51b07dbdb584ada2234109d8b92b05d456d": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "oid": "a51d36c65d2e836c423f89fed2b35b937e70f1a5"
+  },
+  "33ba82bee715ff2422952996a94875c2bca0837de52bc817c3c2bd88c25b69d7": {
+   "additions": 4031,
+   "commits": 3,
+   "deletions": 2,
+   "oid": "7794ea40700659c8cfb8737d1dd93a5b71417c94"
+  },
+  "399441603ba31c5fe2277da7ee1cb517506c034caa32dddb533425eff4461b9b": {
+   "additions": 81,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "2aba2c77ed2cad5b969b8f7605e736380e72c104"
+  },
+  "4251e0bd65be68700db4c1e10d464b47f2a233aab0b6be278f852571de947c81": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "oid": "b9f5ba28531081d20c63ac4b8a9f87dc8d48b896"
+  },
+  "47d91020454bc50f2e9b5f8542d3ea8d190bdd991baed90ff8fbf6064ced4775": {
+   "additions": 25457,
+   "commits": 15,
+   "deletions": 12521,
+   "oid": "97db69c36ad450b9ca6297d146ed83eadec9e933"
+  },
+  "498b2cfe4817f301ca8c221fe38febd7fd9a2f21da7134b7e737db3904569300": {
+   "additions": 100,
+   "commits": 3,
+   "deletions": 1,
+   "oid": "6da7b95a1010dbe9bb580875e2c851a02fe63a45"
+  },
+  "4b8773b4a10f7094ecc1dbccb51bf30e16420e2a6ccb2119bcb65fec5f17f683": {
+   "additions": 11151,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "178e3269e7596cfd9a9195af0e839ac76d0fca83"
+  },
+  "4e8045e65702ab559244ee307289b0433297bff7c9a9cc60280512c4b1716204": {
+   "additions": 31481,
+   "commits": 161,
+   "deletions": 15886,
+   "oid": "86e50680b564a4d913ebf68222552279e9b8d58e"
+  },
+  "4f515d38fa664ab014a06ca4833097b5a3e804f8c48f39f9d4d37c21db262d66": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "oid": "fe1b24ad6331d6f68391199f20f2030dc2482d30"
+  },
+  "50a8e04d36e9ff7d858efb5ab2a8e80aad8aa6a93ba773df101e41c9f07bb775": {
+   "additions": 2158,
+   "commits": 3,
+   "deletions": 3,
+   "oid": "096df98e6589bdd288b85faca443ce5f5818a036"
+  },
+  "60b6f0a34f7bc796346e2d8fe77566bdcefb7999ced7134f136bc431b135ba85": {
+   "additions": 117,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "7ea4ae61b85ee2322be8ae6a1514bb9193b72b96"
+  },
+  "61b305d7ceaf4915ebe964658442811a8de1d55772dc6ad1e1115120d9eef405": {
+   "additions": 573,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "51e4294695fbdf91f86f820a63c3953650fcca22"
+  },
+  "61fc00b4c6f747bae543df6381d86b5af23226c508180d8749cd1584c307efcc": {
+   "additions": 8512,
+   "commits": 23,
+   "deletions": 602,
+   "oid": "aa21c1de81b66c81e35aad7ab87c16639387f924"
+  },
+  "62778bffaf7c3c13522b239a284b479ccdc02715bc8b84e38c459011ab5b0c92": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "oid": "6a548cb5a16883f7967db86efd75ff2517f80ac7"
+  },
+  "663859fd63f6ad708750fa9b3b45f067482f119025fcbb115638147050c2c6a6": {
+   "additions": 1378,
+   "commits": 6,
+   "deletions": 9,
+   "oid": "5782efb81ea12142eb805ce7ba350058223a09ae"
+  },
+  "67b4f1a63a442f32727a2287b5eaee0c1f22057a5038423c6d3d0541758c424c": {
+   "additions": 5432,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "84ddc135158ee2666f2ee2a1ead9c795df826b6b"
+  },
+  "68b62605ba11357615a0d14a5dfe353945bf29bbdf2a271b5dea6e27b67be4bb": {
+   "additions": 1,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "3d43aad3d1a549da8ef0d30e1b05d4e773ddff90"
+  },
+  "6aeebf4f88d2ad1db166a953274277ae036cb8fa4af22296ef5903a1c092e0c7": {
+   "additions": 12735,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "70f91cc8f57f599ffa4a232729f44ee335a553ad"
+  },
+  "7695fb51b38860c99469fbdc975741897ae9c398517893dd9a084eed7d41d5fc": {
+   "additions": 2184,
+   "commits": 8,
+   "deletions": 128,
+   "oid": "6023ea8e6b02b0e51e5788f1a33694b58e2a2e80"
+  },
+  "76d57d7d7c8a67c335a1a221c26f5a941c48fa9501aeb1f853b5ad01aa555aea": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "oid": "36de84754dc2c0f2a452038744276b3ccec71f4e"
+  },
+  "78653cb6b3f4cd0ce1ee85932f9f1545a679d72c33d5ba5d1c55f65719019fd1": {
+   "additions": 8522,
+   "commits": 1,
+   "deletions": 0,
+   "oid": "32575b8d57afa1d55e2935556dbbf2f3a8c61e7a"
+  },
+  "85e8d8304d68f18b3b452a2687e1983adbe3eb294ffbe894b280ed18cc164112": {
+   "additions": 7314,
+   "commits": 3,
+   "deletions": 123,
+   "oid": "0191713ec0ccd3f2ddd5f0891f8968c461c3413e"
+  },
+  "8a2767f6f7de8e4ed0f0187c9785c62e1372ad2b0ca391e70b254b2700944cbd": {
+   "additions": 8244,
+   "commits": 7,
+   "deletions": 123,
+   "oid": "39bcb1989f4258c250eb131b50150324c273db97"
+  },
+  "8abbc50aac8038e25cd4c370667854d2ed8064d1f2b237f82c9d0b767e5082db": {
+   "additions": 3402,
+   "commits": 1,
+   "deletions": 0,
+   "oid": "e7b1952817faa2d7e1962821f3035578f468b100"
+  },
+  "8f7d4e865fc5c6d67ea888032090d6996a7e14f7185674e1569f87cb912e0574": {
+   "additions": 5448,
+   "commits": 1,
+   "deletions": 0,
+   "oid": "b9297dec66aa149fd1190caac5c98d50fada713a"
+  },
+  "9119eb270f7ae7eaaec3326592d5c460cb3863352ae4c0a9bf032e2cbaf70802": {
+   "additions": 6464,
+   "commits": 11,
+   "deletions": 247,
+   "oid": "1b25c030206a7c85d23858e3b09012c6bbbb7d1e"
+  },
+  "93a193835e703784df5ab451c11a37f010b08a4c2497d9a6903a48e361c14d42": {
+   "additions": 659,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "b412e31e6db2ad971f061f0e969ac34d004ef657"
+  },
+  "9761afa286a8151ec0d8bc25a052b120ea1f6a4d6c0aa2215f8b22fb997484c1": {
+   "additions": 7972,
+   "commits": 3,
+   "deletions": 128,
+   "oid": "74f7f108fc53af43ba488b840ad4510d1ee48b7d"
+  },
+  "9898e636acfeef8decef65437f504b6d45eccd112c022fd55872392ea3389b69": {
+   "additions": 6835,
+   "commits": 1,
+   "deletions": 0,
+   "oid": "672c54ad448490c760939de312c15509ceec89f9"
+  },
+  "9b8cdac12496259abb1a026d6cb53966fbf14ea29c4d93aa1728757d17dddc1c": {
+   "additions": 7580,
+   "commits": 11,
+   "deletions": 1365,
+   "oid": "aad6f4537be3ab5b44705fe65a241f273e9228c0"
+  },
+  "a67d8409a5a2ddcd035786747e67fb88cc888023c7d2a9181f19fb49073a6e96": {
+   "additions": 890400,
+   "commits": 1,
+   "deletions": 0,
+   "oid": "d2854e842b4ed6fc018d7a92e4e42af12a04653f"
+  },
+  "b4e7ab6032af55e51cebd230e80c61ec2b9297e2b3830fa968137c0129f0014e": {
+   "additions": 662,
+   "commits": 3,
+   "deletions": 22,
+   "oid": "767a20f17b8611f7cc5f9ca463e100145c48f801"
+  },
+  "b7798ace118b363cac258afc6ac96f72e99db4d8f1b294ccb19fbb41138be739": {
+   "additions": 757,
+   "commits": 4,
+   "deletions": 1,
+   "oid": "76fb6f00bd148643969449b6b95515f33724d47a"
+  },
+  "b9a1574f5927689f3d81009a277ab2e2c2e7d3454e501e0d619cc6eed97a2d97": {
+   "additions": 13297,
+   "commits": 12,
+   "deletions": 3137,
+   "oid": "8edb5204ac1312c7c8698e9f9f4403e51d943ae5"
+  },
+  "c61825e18f62b07cf026cc798206cc859501b42ef42c61500086c325b78746a0": {
+   "additions": 4169,
+   "commits": 3,
+   "deletions": 2,
+   "oid": "f542a2eda6c5b1944f4a590bb099c0d0b03084eb"
+  },
+  "ca53a24aa34e2a128ce5758ea30a34190142887558f4133eef67d9190becc88e": {
+   "additions": 12893,
+   "commits": 2,
+   "deletions": 2664,
+   "oid": "35d85634864e191d1d2dcbdec645beddf340847d"
+  },
+  "d3a4bb8714f1bf5f8011a8a8c472c29537a0d363cc10c62fb6658f99335fa5a3": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "oid": "59cbaed31c4aa60ea8b845096c8184488d9999b5"
+  },
+  "df0f0ede5277b80d9a66aa2d983c28191400436133369bd7688fb2e39474d7c7": {
+   "additions": 401,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "f6102786025a155cad5523bc511bed84b1400787"
+  },
+  "e1f606e483a13046db667f59c67ed7ab91637a84370d6bb2b3084323654ef840": {
+   "additions": 22010,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "1e23986039f60fd2e31bc00a0af2766f3e5d66f1"
+  },
+  "e356fb3b1b8b3c2285a734aab46cf511834408ab464d815590f9f7663a1f37fb": {
+   "additions": 4298224,
+   "commits": 34,
+   "deletions": 4271226,
+   "oid": "a4f87927f1ceb4bb506faa5d64f781e678abaf75"
+  },
+  "e4032218f874124ba542982e62e35116c172b1b6982448fc1bc7a1a2b585e0ea": {
+   "additions": 19393,
+   "commits": 17,
+   "deletions": 232,
+   "oid": "9d6863aa7fdac7b08d49a8cacddc2bc387f435ff"
+  },
+  "e615b69ad6b50c2ac34ef8398f0e22d16426f3652f080291fbd0994169a6ece5": {
+   "additions": 48702,
+   "commits": 48,
+   "deletions": 13601,
+   "oid": "a96e994e24971e6b44a584ad4f9558cfaf97f80a"
+  },
+  "ed3257befe10b41b2927fda56c16ab94267803e35282873463d530237553576e": {
+   "additions": 7738,
+   "commits": 8,
+   "deletions": 91,
+   "oid": "c5b36b638fc46c8b35681b0d5038cd957c8dd855"
+  },
+  "f5c2ced734672facdfb65e0ad836ef551ac8083e2723bc8fc204a87f4360580f": {
+   "additions": 481,
+   "commits": 5,
+   "deletions": 0,
+   "oid": "fc43bc83bd7fbafb28d194dd6acb17ca9f9e1b27"
+  },
+  "f728f02bf341ff23ac2846f5c3e3fbd91154d2af5c2af28dfe8ffd5f60c7db16": {
+   "additions": 359,
+   "commits": 15,
+   "deletions": 159,
+   "oid": "950776964677833533ba3c112b111fb55dd1a0a8"
+  },
+  "f7cdf870d3aadd07426bfea3bc87d9430709ce85ea248aadf484aa879bdce05f": {
+   "additions": 45117,
+   "commits": 12,
+   "deletions": 233,
+   "oid": "7ea20217f8ce34bbcd3e883b3ed525ee84bc761a"
+  },
+  "fa8f626e8ded45a040db88d10ad9b5c73f5278ea8de3ab1d32683c127476eb02": {
+   "additions": 1978,
+   "commits": 2,
+   "deletions": 0,
+   "oid": "be73476df5bb7095eecd3dc454aee49885b85f51"
+  }
+ },
+ "stats": {
+  "additions": 6158800,
+  "commits": 1599,
+  "contributed": 77,
+  "deletions": 4548622,
+  "followers": 25,
+  "private_repos": 20,
+  "repos": 68,
+  "stars": 10
+ }
+}

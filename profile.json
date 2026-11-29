@@ -1,0 +1,31 @@
+{
+  "login": "Tusharkaushik1106",
+  "name": "Tushar Kaushik",
+  "title": "tushar@kaushik",
+  "uptime_since": "2023-09-05",
+  "include_private": true,
+  "other_accounts": ["Tusharkaushik110"],
+  "ignore_commits_over": 0,
+  "skip_merge_commits": false,
+  "info": [
+    ["Role", "Engineer @Aha"],
+    ["Focus", "RAG pipelines, multi-AI orchestration"],
+    ["Builds", "Dev tools, AI systems, production web apps"],
+    ["Previously", "Prepairo, Koncepts, DRDO"],
+    ["Projects.GitLore", "AI repo narrator, RAG chat, VS Code"],
+    ["Projects.DuperMemory", "Chrome ext bridging 5 AI chatbots"],
+    ["Projects.GrindFlow", "Productivity app for flow state"],
+    ["Projects.clipmuxd", "Lightweight phone-to-PC bridge in Go"],
+    null,
+    ["Currently", "Claude maxxing"],
+    null,
+    ["Stack.Frontend", "React, Next.js, Tailwind, Three.js"],
+    ["Stack.Backend", "Node.js, Express, MongoDB, Prisma"]
+  ],
+  "contact": [
+    ["Email.Personal", "k.tushar1106@gmail.com"],
+    ["LinkedIn", "tushar1106"],
+    ["Portfolio", "tusharkaushik.vercel.app"],
+    ["GitHub", "Tusharkaushik1106"]
+  ]
+}
